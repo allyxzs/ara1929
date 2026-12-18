@@ -1,0 +1,58 @@
+{
+  "components": [
+    {
+      "name": "chocolate sponge",
+      "role": "base",
+      "texture": "soft",
+      "temp": "room",
+      "sweet": 7,
+      "acid": 1,
+      "color": "brown"
+    },
+    {
+      "name": "vanilla bean ice cream",
+      "role": "cream",
+      "texture": "creamy",
+      "temp": "frozen",
+      "sweet": 6,
+      "acid": 0,
+      "color": "cream"
+    },
+    {
+      "name": "hazelnut praline crunch",
+      "role": "crunch",
+      "texture": "crisp",
+      "temp": "room",
+      "sweet": 8,
+      "acid": 0,
+      "color": "gold"
+    },
+    {
+      "name": "macerated raspberries",
+      "role": "fruit",
+      "texture": "juicy",
+      "temp": "cold",
+      "sweet": 4,
+      "acid": 7,
+      "color": "red"
+    },
+    {
+      "name": "salted caramel swoosh",
+      "role": "sauce",
+      "texture": "silky",
+      "temp": "warm",
+      "sweet": 9,
+      "acid": 0,
+      "color": "amber"
+    },
+    {
+      "name": "mint leaves",
+      "role": "garnish",
+      "texture": "fresh",
+      "temp": "cold",
+      "sweet": 0,
+      "acid": 1,
+      "color": "green"
+    }
+  ]
+}
